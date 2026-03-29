@@ -1,0 +1,25 @@
+{
+  "name": "crtr-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "description": "CRTR (Civic Resilience & Task Registry) — A backend-less, decentralized protocol for verifiable civic labor.",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "generate:sdk": "turbo run generate:sdk",
+    "format": "prettier --write \"**/*.{ts,js,html,json,css,md}\""
+  },
+  "devDependencies": {
+    "prettier": "^3.3.0",
+    "turbo": "^2.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.0"
+}

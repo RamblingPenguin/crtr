@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+env:
+  TURBO_TOKEN: ${{ secrets.TURBO_TOKEN }}
+  TURBO_TEAM: ${{ vars.TURBO_TEAM }}
+
+jobs:
+  integrate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Enable Corepack
+        run: corepack enable
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@39370e3970a6d050c480ffad4ff0ed4d3fdee5af # v4.0.4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Typecheck and lint
+        run: pnpm turbo run typecheck lint
+
+      - name: Setup AlgoKit CLI
+        run: pipx install algokit
+
+      - name: Start AlgoKit LocalNet
+        run: algokit localnet start
+
+      - name: Build packages and apps
+        run: pnpm turbo run build
+
+      - name: Run contract tests
+        run: pnpm turbo run test
+
+      - name: Stop AlgoKit LocalNet
+        if: always()
+        run: algokit localnet stop

@@ -1,0 +1,27 @@
+/* 
+ * CRTR Website Theme - Structural Basics
+ * All M3 design tokens and colors are supplied by @crtr/ui.
+ */
+
+:root {
+  /* Layout Utility */
+  --content-max-width: 1200px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

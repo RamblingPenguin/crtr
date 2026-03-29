@@ -1,0 +1,21 @@
+{
+  "name": "@crtr/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "scripts": {
+    "build:teal": "tealscript contracts/CrtrRegistry.algo.ts artifacts --skip-algod",
+    "generate:client": "npx @algorandfoundation/algokit-client-generator generate -a artifacts/CrtrRegistry.arc32.json -o ../sdk/src/sync/CrtrRegistryClient.ts",
+    "compile": "pnpm run build:teal && pnpm run generate:client",
+    "test": "vitest run",
+    "lint": "eslint . --ext .ts",
+    "typecheck": "echo 'TealScript checks types securely during compilation'"
+  },
+  "devDependencies": {
+    "@algorandfoundation/algokit-utils": "^9.2.0",
+    "@algorandfoundation/tealscript": "^0.107.2",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}

@@ -1,0 +1,134 @@
+# =============================================================================
+# CRTR .gitignore
+# Comprehensive ignore list for the CRTR monorepo.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Dependencies
+# -----------------------------------------------------------------------------
+node_modules/
+
+# -----------------------------------------------------------------------------
+# Build Outputs
+# -----------------------------------------------------------------------------
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# -----------------------------------------------------------------------------
+# Turborepo
+# -----------------------------------------------------------------------------
+.turbo/
+
+# -----------------------------------------------------------------------------
+# AlgoKit / Algorand
+# -----------------------------------------------------------------------------
+.algokit/
+packages/contracts/artifacts/
+
+# -----------------------------------------------------------------------------
+# AI Agent Scratch & Intermediate Files
+# -----------------------------------------------------------------------------
+# Orchestration prompts (not source code — used for agent handoff only)
+docs/prompts/
+
+# Agent planning, task tracking, and scratch files
+# These are generated during AI-assisted development sessions and must not
+# be committed. Agents should use .scratch/ directories instead (see agents.md).
+**/implementation_plan.md
+**/task.md
+**/walkthrough.md
+**/.scratch/
+**/scratch/
+**/PLAN.md
+**/TASK.md
+**/TODO.md
+
+# Gemini / Copilot / Cursor / Windsurf agent directories
+.gemini/
+.copilot/
+.cursor/
+.windsurf/
+.aider*
+
+# -----------------------------------------------------------------------------
+# IDE & Editor
+# -----------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# -----------------------------------------------------------------------------
+# OS Generated Files
+# -----------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+
+# -----------------------------------------------------------------------------
+# Environment & Secrets
+# -----------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.p12
+
+# -----------------------------------------------------------------------------
+# Logs
+# -----------------------------------------------------------------------------
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# -----------------------------------------------------------------------------
+# Test & Coverage
+# -----------------------------------------------------------------------------
+coverage/
+.nyc_output/
+*.lcov
+test-results/
+playwright-report/
+
+# -----------------------------------------------------------------------------
+# Package Manager
+# -----------------------------------------------------------------------------
+# pnpm-lock.yaml is INCLUDED (do not ignore it)
+# npm shrinkwrap and yarn lock are not used
+package-lock.json
+yarn.lock
+.yarn/
+.pnp.*
+
+# -----------------------------------------------------------------------------
+# Miscellaneous
+# -----------------------------------------------------------------------------
+*.tgz
+*.gz
+*.zip
+*.tar
+*.bak
+*.tmp
+*.temp
