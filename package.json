@@ -13,8 +13,8 @@
     "format": "prettier --write \"**/*.{ts,js,html,json,css,md}\""
   },
   "devDependencies": {
-    "prettier": "^3.3.0",
-    "turbo": "^2.0.0",
+    "prettier": "^3.8.2",
+    "turbo": "^2.9.6",
     "typescript": "^5.5.0"
   },
   "engines": {
