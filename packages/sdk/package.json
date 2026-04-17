@@ -19,6 +19,6 @@
     "tweetnacl": "^1.0.3"
   },
   "devDependencies": {
-    "typescript": "^5.5.0"
+    "typescript": "^6.0.2"
   }
 }
