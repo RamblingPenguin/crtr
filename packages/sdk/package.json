@@ -13,8 +13,8 @@
   },
   "dependencies": {
     "@algorandfoundation/algokit-utils": "^9.2.0",
-    "@turf/turf": "^7.1.0",
-    "algosdk": "^3.0.0",
+    "@turf/turf": "^7.3.5",
+    "algosdk": "^3.6.0",
     "idb": "^8.0.0",
     "tweetnacl": "^1.0.3"
   },
