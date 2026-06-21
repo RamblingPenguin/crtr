@@ -15,14 +15,14 @@
     "@crtr/sdk": "workspace:*",
     "@crtr/ui": "workspace:*",
     "@material/web": "^2.0.0",
-    "algosdk": "^3.0.0",
+    "algosdk": "^3.6.0",
     "idb": "^8.0.0",
-    "lit": "^3.2.0"
+    "lit": "^3.3.3"
   },
   "devDependencies": {
     "@types/node": "^25.5.0",
     "typescript": "^5.5.0",
     "vite": "^6.0.0",
-    "vite-plugin-pwa": "^1.2.0"
+    "vite-plugin-pwa": "^1.3.0"
   }
 }
