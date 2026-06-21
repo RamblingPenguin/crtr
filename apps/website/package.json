@@ -14,7 +14,7 @@
   "dependencies": {
     "@crtr/ui": "workspace:*",
     "@material/web": "^2.0.0",
-    "lit": "^3.2.0"
+    "lit": "^3.3.3"
   },
   "devDependencies": {
     "typescript": "^5.5.0",
